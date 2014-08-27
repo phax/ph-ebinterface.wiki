@@ -26,4 +26,4 @@ Die [Klasse mit Beispiel-Methoden](https://github.com/phax/ph-ebinterface/blob/m
 
 # Signatur validieren
 
-Um die XMLDsig Signatur einer ebInterface Rechnung zu überprüfen kann [die Beispiel-Klasse](https://github.com/phax/ph-ebinterface/wiki/FirstSteps) heran gezogen werden.
+Um die XMLDsig Signatur einer ebInterface Rechnung zu überprüfen kann [die Beispiel-Klasse](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/FuncTestWikiSignatureDE.java) heran gezogen werden.
