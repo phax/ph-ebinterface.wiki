@@ -1,4 +1,4 @@
-Für eine deutsche Version bitte ErsteSchritte ansehen
+Für eine deutsche Version bitte [Erste Schritte](https://github.com/phax/ph-ebinterface/wiki/ErsteSchritte) ansehen
 
 # Prerequisites
 
@@ -310,7 +310,6 @@ To validate the XML DSig signature of a DOM document try the following example:
       // Document does not contain a signature
       return true;
     }
-
     // Document contains a signature
     try
     {
@@ -320,7 +319,6 @@ To validate the XML DSig signature of a DOM document try the following example:
         // Signature contained and valid
         return true;
       }
-
       // Signature contained but invalid
       if (!aSVR.getInvalidReferenceIndices ().isEmpty ())
         System.out.println ("The following reference indices are invalid: " + aSVR.getInvalidReferenceIndices ());
