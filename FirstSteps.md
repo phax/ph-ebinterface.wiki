@@ -34,9 +34,9 @@ To read an ebInterface 3.0 invoice from disk try the following example:
    *         If the content of the passed file is no valid ebInterface document
    */
   @Nonnull
-  public com.phloc.ebinterface.v30.Ebi30InvoiceType readEbInterface30 (@Nonnull final java.io.File aFile)
+  public com.helger.ebinterface.v30.Ebi30InvoiceType readEbInterface30 (@Nonnull final java.io.File aFile)
   {
-    final com.phloc.ebinterface.v30.Ebi30InvoiceType aInvoice = new com.phloc.ebinterface.EbInterface30Marshaller ().read (aFile);
+    final com.helger.ebinterface.v30.Ebi30InvoiceType aInvoice = new com.helger.ebinterface.EbInterface30Marshaller ().read (aFile);
     if (aInvoice == null)
       throw new IllegalArgumentException ("The passed file is not a valid ebInterface 3.0 document. See the console for details.");
     return aInvoice;
@@ -56,9 +56,9 @@ To read an ebInterface 3.0 invoice from an existing DOM node try the following e
    *         document
    */
   @Nonnull
-  public com.phloc.ebinterface.v30.Ebi30InvoiceType readEbInterface30 (@Nonnull final org.w3c.dom.Node aNode)
+  public com.helger.ebinterface.v30.Ebi30InvoiceType readEbInterface30 (@Nonnull final org.w3c.dom.Node aNode)
   {
-    final com.phloc.ebinterface.v30.Ebi30InvoiceType aInvoice = new com.phloc.ebinterface.EbInterface30Marshaller ().read (aNode);
+    final com.helger.ebinterface.v30.Ebi30InvoiceType aInvoice = new com.helger.ebinterface.EbInterface30Marshaller ().read (aNode);
     if (aInvoice == null)
       throw new IllegalArgumentException ("The passed DOM node is not a valid ebInterface 3.0 document. See the console for details.");
     return aInvoice;
@@ -78,9 +78,9 @@ To read an ebInterface 3.0.2 invoice from disk try the following example:
    *         If the content of the passed file is no valid ebInterface document
    */
   @Nonnull
-  public com.phloc.ebinterface.v302.Ebi302InvoiceType readEbInterface302 (@Nonnull final java.io.File aFile)
+  public com.helger.ebinterface.v302.Ebi302InvoiceType readEbInterface302 (@Nonnull final java.io.File aFile)
   {
-    final com.phloc.ebinterface.v302.Ebi302InvoiceType aInvoice = new com.phloc.ebinterface.EbInterface302Marshaller ().read (aFile);
+    final com.helger.ebinterface.v302.Ebi302InvoiceType aInvoice = new com.helger.ebinterface.EbInterface302Marshaller ().read (aFile);
     if (aInvoice == null)
       throw new IllegalArgumentException ("The passed file is not a valid ebInterface 3.0.2 document. See the console for details.");
     return aInvoice;
@@ -100,9 +100,9 @@ To read an ebInterface 3.0.2 invoice from an existing DOM node try the following
    *         document
    */
   @Nonnull
-  public com.phloc.ebinterface.v302.Ebi302InvoiceType readEbInterface302 (@Nonnull final org.w3c.dom.Node aNode)
+  public com.helger.ebinterface.v302.Ebi302InvoiceType readEbInterface302 (@Nonnull final org.w3c.dom.Node aNode)
   {
-    final com.phloc.ebinterface.v302.Ebi302InvoiceType aInvoice = new com.phloc.ebinterface.EbInterface302Marshaller ().read (aNode);
+    final com.helger.ebinterface.v302.Ebi302InvoiceType aInvoice = new com.helger.ebinterface.EbInterface302Marshaller ().read (aNode);
     if (aInvoice == null)
       throw new IllegalArgumentException ("The passed DOM node is not a valid ebInterface 3.0.2 document. See the console for details.");
     return aInvoice;
@@ -123,9 +123,9 @@ To read an ebInterface 4.0 invoice from disk try the following example:
    *         If the content of the passed file is no valid ebInterface document
    */
   @Nonnull
-  public com.phloc.ebinterface.v40.Ebi40InvoiceType readEbInterface40 (@Nonnull final java.io.File aFile)
+  public com.helger.ebinterface.v40.Ebi40InvoiceType readEbInterface40 (@Nonnull final java.io.File aFile)
   {
-    final com.phloc.ebinterface.v40.Ebi40InvoiceType aInvoice = new com.phloc.ebinterface.EbInterface40Marshaller ().read (aFile);
+    final com.helger.ebinterface.v40.Ebi40InvoiceType aInvoice = new com.helger.ebinterface.EbInterface40Marshaller ().read (aFile);
     if (aInvoice == null)
       throw new IllegalArgumentException ("The passed file is not a valid ebInterface 4.0 document. See the console for details.");
     return aInvoice;
@@ -145,9 +145,9 @@ To read an ebInterface 4.0 invoice from an existing DOM node try the following e
    *         document
    */
   @Nonnull
-  public com.phloc.ebinterface.v40.Ebi40InvoiceType readEbInterface40 (@Nonnull final org.w3c.dom.Node aNode)
+  public com.helger.ebinterface.v40.Ebi40InvoiceType readEbInterface40 (@Nonnull final org.w3c.dom.Node aNode)
   {
-    final com.phloc.ebinterface.v40.Ebi40InvoiceType aInvoice = new com.phloc.ebinterface.EbInterface40Marshaller ().read (aNode);
+    final com.helger.ebinterface.v40.Ebi40InvoiceType aInvoice = new com.helger.ebinterface.EbInterface40Marshaller ().read (aNode);
     if (aInvoice == null)
       throw new IllegalArgumentException ("The passed DOM node is not a valid ebInterface 4.0 document. See the console for details.");
     return aInvoice;
@@ -170,10 +170,10 @@ To write an ebInterface 3.0 invoice to disk try the following example:
    *         written to the file
    */
   @Nonnull
-  public void writeEbInterface30File (@Nonnull final com.phloc.ebinterface.v30.Ebi30InvoiceType aInvoice,
+  public void writeEbInterface30File (@Nonnull final com.helger.ebinterface.v30.Ebi30InvoiceType aInvoice,
                                       @Nonnull final java.io.File aFile)
   {
-    if (new com.phloc.ebinterface.EbInterface30Marshaller ().write (aInvoice, aFile).isFailure ())
+    if (new com.helger.ebinterface.EbInterface30Marshaller ().write (aInvoice, aFile).isFailure ())
       throw new IllegalArgumentException ("The passed invoice is not a valid ebInterface 3.0 invoice. See the console for details.");
   }
 ```
@@ -190,9 +190,9 @@ To convert an ebInterface 3.0 invoice to a DOM document try the following exampl
    *         converted to XML
    */
   @Nonnull
-  public org.w3c.dom.Document getEbInterface30Document (@Nonnull final com.phloc.ebinterface.v30.Ebi30InvoiceType aInvoice)
+  public org.w3c.dom.Document getEbInterface30Document (@Nonnull final com.helger.ebinterface.v30.Ebi30InvoiceType aInvoice)
   {
-    final org.w3c.dom.Document ret = new com.phloc.ebinterface.EbInterface30Marshaller ().write (aInvoice);
+    final org.w3c.dom.Document ret = new com.helger.ebinterface.EbInterface30Marshaller ().write (aInvoice);
     if (ret == null)
       throw new IllegalArgumentException ("The passed invoice is not a valid ebInterface 3.0 invoice. See the console for details.");
     return ret;
@@ -215,10 +215,10 @@ To write an ebInterface 3.0.2 invoice to disk try the following example:
    *         written to the file
    */
   @Nonnull
-  public void writeEbInterface302File (@Nonnull final com.phloc.ebinterface.v302.Ebi302InvoiceType aInvoice,
+  public void writeEbInterface302File (@Nonnull final com.helger.ebinterface.v302.Ebi302InvoiceType aInvoice,
                                        @Nonnull final java.io.File aFile)
   {
-    if (new com.phloc.ebinterface.EbInterface302Marshaller ().write (aInvoice, aFile).isFailure ())
+    if (new com.helger.ebinterface.EbInterface302Marshaller ().write (aInvoice, aFile).isFailure ())
       throw new IllegalArgumentException ("The passed invoice is not a valid ebInterface 3.0.2 invoice. See the console for details.");
   }
 ```
@@ -235,9 +235,9 @@ To convert an ebInterface 3.0.2 invoice to a DOM document try the following exam
    *         converted to XML
    */
   @Nonnull
-  public org.w3c.dom.Document getEbInterface302Document (@Nonnull final com.phloc.ebinterface.v302.Ebi302InvoiceType aInvoice)
+  public org.w3c.dom.Document getEbInterface302Document (@Nonnull final com.helger.ebinterface.v302.Ebi302InvoiceType aInvoice)
   {
-    final org.w3c.dom.Document ret = new com.phloc.ebinterface.EbInterface302Marshaller ().write (aInvoice);
+    final org.w3c.dom.Document ret = new com.helger.ebinterface.EbInterface302Marshaller ().write (aInvoice);
     if (ret == null)
       throw new IllegalArgumentException ("The passed invoice is not a valid ebInterface 3.0.2 invoice. See the console for details.");
     return ret;
@@ -260,10 +260,10 @@ To write an ebInterface 4.0 invoice to disk try the following example:
    *         written to the file
    */
   @Nonnull
-  public void writeEbInterface40File (@Nonnull final com.phloc.ebinterface.v40.Ebi40InvoiceType aInvoice,
+  public void writeEbInterface40File (@Nonnull final com.helger.ebinterface.v40.Ebi40InvoiceType aInvoice,
                                       @Nonnull final java.io.File aFile)
   {
-    if (new com.phloc.ebinterface.EbInterface40Marshaller ().write (aInvoice, aFile).isFailure ())
+    if (new com.helger.ebinterface.EbInterface40Marshaller ().write (aInvoice, aFile).isFailure ())
       throw new IllegalArgumentException ("The passed invoice is not a valid ebInterface 4.0 invoice. See the console for details.");
   }
 ```
@@ -280,9 +280,9 @@ To convert an ebInterface 4.0 invoice to a DOM document try the following exampl
    *         converted to XML
    */
   @Nonnull
-  public org.w3c.dom.Document getEbInterface40Document (@Nonnull final com.phloc.ebinterface.v40.Ebi40InvoiceType aInvoice)
+  public org.w3c.dom.Document getEbInterface40Document (@Nonnull final com.helger.ebinterface.v40.Ebi40InvoiceType aInvoice)
   {
-    final org.w3c.dom.Document ret = new com.phloc.ebinterface.EbInterface40Marshaller ().write (aInvoice);
+    final org.w3c.dom.Document ret = new com.helger.ebinterface.EbInterface40Marshaller ().write (aInvoice);
     if (ret == null)
       throw new IllegalArgumentException ("The passed invoice is not a valid ebInterface 4.0 invoice. See the console for details.");
     return ret;
@@ -305,7 +305,7 @@ To validate the XML DSig signature of a DOM document try the following example:
   @Nonnull
   public boolean hasSignatureAndIsValid (@Nonnull final org.w3c.dom.Document aDoc)
   {
-    if (!com.phloc.xmldsig.XMLDSigValidator.containsSignature (aDoc))
+    if (!com.helger.xmldsig.XMLDSigValidator.containsSignature (aDoc))
     {
       // Document does not contain a signature
       return true;
@@ -314,7 +314,7 @@ To validate the XML DSig signature of a DOM document try the following example:
     // Document contains a signature
     try
     {
-      final com.phloc.xmldsig.XMLDSigValidationResult aSVR = com.phloc.xmldsig.XMLDSigValidator.validateSignature (aDoc);
+      final com.helger.xmldsig.XMLDSigValidationResult aSVR = com.helger.xmldsig.XMLDSigValidator.validateSignature (aDoc);
       if (aSVR.isValid ())
       {
         // Signature contained and valid
