@@ -18,7 +18,7 @@ Die Maven-Konfiguration muss zur Verwendung von phloc-ebinterface so angepasst w
   </dependencies>
   ...
 </project>
-}}}
+```
 
 # ebInterface 3.0 Rechnungen lesen
 
