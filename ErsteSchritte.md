@@ -22,8 +22,8 @@ Die Maven-Konfiguration muss zur Verwendung von phloc-ebinterface so angepasst w
 
 # ebInterface Rechnungen lesen und schreiben
 
-Die [Klasse mit Beispiel-Methoden](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/FuncTestWikiReadWriteDE.java) zeigt am Besten wie ebInterface Rechnungen am einfachsten gelesen bzw. geschrieben werden kann.
+Die [Klasse mit Beispiel-Methoden](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/WikiReadWriteDEFuncTest.java) zeigt am Besten wie ebInterface Rechnungen am einfachsten gelesen bzw. geschrieben werden kann.
 
 # Signatur validieren
 
-Um die XMLDsig Signatur einer ebInterface Rechnung zu überprüfen kann [die Beispiel-Klasse](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/FuncTestWikiSignatureDE.java) heran gezogen werden.
+Um die XMLDsig Signatur einer ebInterface Rechnung zu überprüfen kann [die Beispiel-Klasse](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/WikiSignatureDEFuncTest.java) heran gezogen werden.
