@@ -22,7 +22,7 @@ Maven configuration to use ph-ebinterface out of the box:
 
 # Reading and writing ebInterface invoices
 
-The [example class](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/FuncTestWikiReadWriteEN.java) shows how to read and/or write ebInterface files in all different versions.
+The [example class](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/WikiReadWriteENFuncTest.java) shows how to read and/or write ebInterface files in all different versions.
 
 
 # Validating a signature
