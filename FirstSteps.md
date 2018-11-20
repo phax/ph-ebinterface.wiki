@@ -27,4 +27,4 @@ The [example class](https://github.com/phax/ph-ebinterface/blob/master/src/test/
 
 # Validating a signature
 
-To validate XMLDsig signatures on ebInterface invoices you may have a look at the [example class](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/FuncTestWikiSignatureEN.java) for that.
+To validate XMLDsig signatures on ebInterface invoices you may have a look at the [example class](https://github.com/phax/ph-ebinterface/blob/master/src/test/java/com/helger/ebinterface/supplementary/wiki/WikiSignatureENFuncTest.java) for that.
