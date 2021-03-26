@@ -2,7 +2,7 @@ For an English version check [First steps](https://github.com/phax/ph-ebinterfac
 
 # Voraussetzungen
 
-  * Es wird mindestens das Java JDK 1.6 (oder höher) benötigt.
+  * Es wird mindestens das Java JDK 1.8 (oder höher) benötigt.
   * Als Build Tool wird Apache Maven3 empfohlen.
 
 Die Maven-Konfiguration muss zur Verwendung von phloc-ebinterface so angepasst werden:
@@ -13,7 +13,7 @@ Die Maven-Konfiguration muss zur Verwendung von phloc-ebinterface so angepasst w
     <dependency>
       <groupId>com.helger</groupId>
       <artifactId>ph-ebinterface</artifactId>
-      <version>3.1.0</version>
+      <version>6.3.0</version>
     </dependency>
   </dependencies>
   ...

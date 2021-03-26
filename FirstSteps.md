@@ -2,7 +2,7 @@ Für eine deutsche Version bitte [Erste Schritte](https://github.com/phax/ph-ebi
 
 # Prerequisites
 
-  * As a prerequisite you need a Java 1.6 (or higher) JDK.
+  * As a prerequisite you need a Java 1.8 (or higher) JDK.
   * Maven3 is recommended as the building platform.
 
 Maven configuration to use ph-ebinterface out of the box:
@@ -13,7 +13,7 @@ Maven configuration to use ph-ebinterface out of the box:
     <dependency>
       <groupId>com.helger</groupId>
       <artifactId>ph-ebinterface</artifactId>
-      <version>3.1.0</version>
+      <version>6.3.0</version>
     </dependency>
   </dependencies>
   ...
